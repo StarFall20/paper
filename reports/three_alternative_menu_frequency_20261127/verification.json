@@ -1,0 +1,12 @@
+{
+  "verified_orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "replayed_states": 18,
+  "examples_sha256": "ca9f1b6ad4269754ee21abf4d607a9114b3e6316cb9c1d38cd2cda6ed5d4c1b5"
+}
